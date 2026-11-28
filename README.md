@@ -1,31 +1,36 @@
 <div align="center">
 
-# Hi, I'm ALFA 👋
-
-### Full-stack developer · Web3 + AI · México 🇲🇽
-
-I build things that move real value: contracts as the only authority, AI that is checked by code, and interfaces people actually use.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" alt="ALFA: full-stack developer, Web3 + AI, Mexico. 29 open-source projects, 14 hackathons." width="100%" />
+</picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-alfa--edg.vercel.app-111?style=for-the-badge&logo=vercel&logoColor=white)](https://alfa-edg.vercel.app)
 [![X](https://img.shields.io/badge/@ALFA__EDG-000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ALFA_EDG)
-[![Instagram](https://img.shields.io/badge/@alfa__edg.mou_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alfa_edg.mou/)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-<br/>
-![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=white)
-![Stellar](https://img.shields.io/badge/Stellar-000?logo=stellar&logoColor=white)
-![Arbitrum](https://img.shields.io/badge/Arbitrum-2D374B?logo=arbitrum&logoColor=white)
-![Hedera](https://img.shields.io/badge/Hedera-222?logo=hedera&logoColor=white)
-![Casper](https://img.shields.io/badge/Casper-FF0011)
-![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
+[![Instagram](https://img.shields.io/badge/@alfa__edg.mou-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alfa_edg.mou/)
 
 </div>
+
+## 👋 Hi, I'm ALFA
+
+I'm a full-stack developer from Mexico who builds at the edge of **Web3 and AI**, mostly at hackathons, always shipping something people can open and use.
+
+- 🔐 **Contracts as the only authority.** Escrows, privacy pools and sealed bids where funds move by code, never by a support ticket.
+- 🧠 **AI that gets checked by code.** Models classify and write; deterministic code makes the decisions and keeps the answers honest.
+- 🇲🇽 **Built for Latin America.** Spanish first, WhatsApp-friendly, light on data, and priced for real budgets.
+- 🚀 **Ship, then polish.** Every README says what works today and what doesn't.
+
+**Latest:** 🦎 [Pepe, el compañero que se equivoca](https://github.com/ALFA117/pepe-companero): an axolotl classmate who gets his homework wrong on purpose so kids learn by correcting him. Built for the UniconHub Hack 2026. [Try it](https://pepe-companero.vercel.app) · [Watch the videos](https://pepe-companero.vercel.app/demo)
+
+## 🧰 Stack
+
+| | |
+|:--|:--|
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Motion](https://img.shields.io/badge/Motion-111?style=flat-square&logo=framer&logoColor=white) |
+| **Backend & data** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white) |
+| **Chains** | ![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white) ![Stellar](https://img.shields.io/badge/Stellar_·_Soroban-000?style=flat-square&logo=stellar&logoColor=white) ![Arbitrum](https://img.shields.io/badge/Arbitrum-2D374B?style=flat-square&logo=arbitrum&logoColor=white) ![Hedera](https://img.shields.io/badge/Hedera-222?style=flat-square&logo=hedera&logoColor=white) ![Casper](https://img.shields.io/badge/Casper-FF0011?style=flat-square) |
+| **AI** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-1A73E8?style=flat-square&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-111?style=flat-square&logo=openai&logoColor=white) |
 
 ---
 
