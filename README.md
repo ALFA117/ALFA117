@@ -135,7 +135,7 @@ A noir amnesia platformer where an AI narrator writes your memory fragments; fin
 | [kipu-anon](https://github.com/ALFA117/kipu-anon) | Deterministic pseudonymization of a payments corpus | 🟢 |
 | [Crystal-Vanilla](https://github.com/ALFA117/Crystal-Vanilla) | Production calculator for manufacturing runs | 🟡 |
 | [Flor-de-SIL](https://github.com/ALFA117/Flor-de-SIL) | Flower-arrangement catalog with admin panel | 🟡 |
-| [ALFA_EDG](https://github.com/ALFA117/ALFA_EDG) | This portfolio: 38 projects with links and real status, ES/EN | 🟢 |
+| [ALFA_EDG](https://github.com/ALFA117/ALFA_EDG) | This portfolio: 42 projects with links and real status, ES/EN | 🟢 |
 
 ---
 
