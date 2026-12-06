@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner-light.svg" alt="ALFA: full-stack developer, Web3 + AI, Mexico. 29 open-source projects, 14 hackathons." width="100%" />
+  <img src="assets/banner-light.svg" alt="ALFA: full-stack developer, Web3 + AI, Mexico. 35 open-source projects, 17+ hackathons, 467 technologies." width="100%" />
 </picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-alfa--edg.vercel.app-111?style=for-the-badge&logo=vercel&logoColor=white)](https://alfa-edg.vercel.app)
@@ -30,17 +30,23 @@ Everything I have worked with since 2016, from the basics (HTML, CSS, JavaScript
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/frontend-dark.svg" /><img src="assets/stack/frontend-light.svg" alt="Frontend" width="100%" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mobile-desktop-dark.svg" /><img src="assets/stack/mobile-desktop-light.svg" alt="Mobile & desktop" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/chains-web3-dark.svg" /><img src="assets/stack/chains-web3-light.svg" alt="Chains & Web3" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/ai-dark.svg" /><img src="assets/stack/ai-light.svg" alt="AI" width="100%" /></picture>
+
+<details>
+<summary><b>Show 207 more:</b> backend &amp; APIs, data, mobile &amp; desktop, testing, DevOps &amp; design</summary>
+<br/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/backend-apis-dark.svg" /><img src="assets/stack/backend-apis-light.svg" alt="Backend & APIs" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-dark.svg" /><img src="assets/stack/data-light.svg" alt="Data" width="100%" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/chains-web3-dark.svg" /><img src="assets/stack/chains-web3-light.svg" alt="Chains & Web3" width="100%" /></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/ai-dark.svg" /><img src="assets/stack/ai-light.svg" alt="AI" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mobile-desktop-dark.svg" /><img src="assets/stack/mobile-desktop-light.svg" alt="Mobile & desktop" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/testing-devops-media-dark.svg" /><img src="assets/stack/testing-devops-media-light.svg" alt="Testing, DevOps & media" width="100%" /></picture>
+
+</details>
 
 <sub>Logos in SVG from <a href="https://svgl.app">svgl.app</a> and <a href="https://simpleicons.org">Simple Icons</a> (fetched with my <code>/logos-svg</code> skill); the rest are each project's official GitHub avatar.</sub>
 
@@ -55,6 +61,17 @@ Everything I have worked with since 2016, from the basics (HTML, CSS, JavaScript
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ALFA117/alfa-skills/main/instalar.sh | bash
 ```
+
+---
+
+## 📈 Activity
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ALFA117&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark&title_color=a78bfa&icon_color=22d3ee" /><img src="https://github-readme-stats.vercel.app/api?username=ALFA117&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=7c3aed&icon_color=0891b2" alt="ALFA's GitHub stats" height="170" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ALFA117&hide_border=true&theme=github-dark-blue&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa" /><img src="https://streak-stats.demolab.com?user=ALFA117&hide_border=true&ring=7c3aed&fire=0891b2&currStreakLabel=7c3aed" alt="ALFA's contribution streak" height="170" /></picture>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALFA117/ALFA117/output/snake-dark.svg" /><img src="https://raw.githubusercontent.com/ALFA117/ALFA117/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%" /></picture>
 
 ---
 
@@ -160,6 +177,13 @@ A noir amnesia platformer where an AI narrator writes your memory fragments; fin
 | [Crystal-Vanilla](https://github.com/ALFA117/Crystal-Vanilla) | Production calculator for manufacturing runs | 🟡 |
 | [Flor-de-SIL](https://github.com/ALFA117/Flor-de-SIL) | Flower-arrangement catalog with admin panel | 🟡 |
 | [ALFA_EDG](https://github.com/ALFA117/ALFA_EDG) | This portfolio: 42 projects with links and real status, ES/EN | 🟢 |
+
+**Workshops & templates**
+
+| Project | What it does | |
+|:--|:--|:--:|
+| [Workshop-PolkaVM](https://github.com/ALFA117/Workshop-PolkaVM) | Workshop: create your first ERC-20 token on Passet Hub with PolkaVM | 🟢 |
+| [ProyectoBase](https://github.com/ALFA117/ProyectoBase) | Base template for BB101 teams, week-by-week deliverables (fork it) | 🟢 |
 
 ---
 
