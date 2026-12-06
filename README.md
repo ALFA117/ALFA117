@@ -24,11 +24,13 @@ I'm a full-stack developer from Mexico who builds at the edge of **Web3 and AI**
 
 ## 🧰 Stack
 
-Everything I have shipped with across my repos, from the basics (HTML, CSS, JavaScript) to ZK circuits and AI agents: **114 technologies**.
+Everything I have worked with since 2016, from the basics (HTML, CSS, JavaScript, jQuery, PHP) to ZK circuits and AI agents: **241 technologies**.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg" /><img src="assets/stack/languages-light.svg" alt="Languages" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/frontend-dark.svg" /><img src="assets/stack/frontend-light.svg" alt="Frontend" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mobile-desktop-dark.svg" /><img src="assets/stack/mobile-desktop-light.svg" alt="Mobile & desktop" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/backend-apis-dark.svg" /><img src="assets/stack/backend-apis-light.svg" alt="Backend & APIs" width="100%" /></picture>
 
