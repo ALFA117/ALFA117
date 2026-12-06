@@ -24,40 +24,25 @@ I'm a full-stack developer from Mexico who builds at the edge of **Web3 and AI**
 
 ## 🧰 Stack
 
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td>
-<img src="assets/logos/typescript.svg" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/rust-dark.svg" /><img src="assets/logos/rust-light.svg" height="40" alt="Rust" title="Rust" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/solidity-dark.svg" /><img src="assets/logos/solidity-light.svg" height="40" alt="Solidity" title="Solidity" /></picture>&nbsp;&nbsp;<img src="assets/logos/python.svg" height="40" alt="Python" title="Python" />
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
-<img src="assets/logos/next-js.svg" height="40" alt="Next.js" title="Next.js" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/react-dark.svg" /><img src="assets/logos/react-light.svg" height="40" alt="React" title="React" /></picture>&nbsp;&nbsp;<img src="assets/logos/tailwindcss.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/framer-dark.svg" /><img src="assets/logos/framer-light.svg" height="40" alt="Motion (Framer)" title="Motion (Framer)" /></picture>
-</td>
-</tr>
-<tr>
-<td><b>Backend &amp; data</b></td>
-<td>
-<img src="assets/logos/node-js.svg" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;<img src="assets/logos/supabase.svg" height="40" alt="Supabase" title="Supabase" />&nbsp;&nbsp;<img src="assets/logos/postgresql.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/vercel-dark.svg" /><img src="assets/logos/vercel-light.svg" height="40" alt="Vercel" title="Vercel" /></picture>
-</td>
-</tr>
-<tr>
-<td><b>Chains</b></td>
-<td>
-<img src="assets/logos/solana.svg" height="40" alt="Solana" title="Solana" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/stellar-dark.svg" /><img src="assets/logos/stellar-light.svg" height="40" alt="Stellar · Soroban" title="Stellar · Soroban" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/hedera-dark.svg" /><img src="assets/logos/hedera-light.svg" height="40" alt="Hedera" title="Hedera" /></picture>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Arbitrum-2D374B?style=flat-square" height="28" alt="Arbitrum" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Casper-FF0011?style=flat-square" height="28" alt="Casper" />
-</td>
-</tr>
-<tr>
-<td><b>AI</b></td>
-<td>
-<img src="assets/logos/claude-code.svg" height="40" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;<img src="assets/logos/gemini.svg" height="40" alt="Gemini" title="Gemini" />&nbsp;&nbsp;<img src="assets/logos/groq.svg" height="40" alt="Groq" title="Groq" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/openai-dark.svg" /><img src="assets/logos/openai-light.svg" height="40" alt="OpenAI Whisper" title="OpenAI Whisper" /></picture>
-</td>
-</tr>
-</table>
+Everything I have shipped with across my repos, from the basics (HTML, CSS, JavaScript) to ZK circuits and AI agents: **114 technologies**.
 
-<sub>Logos in SVG from <a href="https://svgl.app">svgl.app</a> and <a href="https://simpleicons.org">Simple Icons</a>, fetched with my <code>/logos-svg</code> skill.</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg" /><img src="assets/stack/languages-light.svg" alt="Languages" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/frontend-dark.svg" /><img src="assets/stack/frontend-light.svg" alt="Frontend" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/backend-apis-dark.svg" /><img src="assets/stack/backend-apis-light.svg" alt="Backend & APIs" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-dark.svg" /><img src="assets/stack/data-light.svg" alt="Data" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/chains-web3-dark.svg" /><img src="assets/stack/chains-web3-light.svg" alt="Chains & Web3" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/ai-dark.svg" /><img src="assets/stack/ai-light.svg" alt="AI" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/testing-devops-media-dark.svg" /><img src="assets/stack/testing-devops-media-light.svg" alt="Testing, DevOps & media" width="100%" /></picture>
+
+<sub>Logos in SVG from <a href="https://svgl.app">svgl.app</a> and <a href="https://simpleicons.org">Simple Icons</a> (fetched with my <code>/logos-svg</code> skill); the rest are each project's official GitHub avatar.</sub>
+
+---
 
 ## 🧩 My Claude Code skills
 
