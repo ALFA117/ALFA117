@@ -24,13 +24,50 @@ I'm a full-stack developer from Mexico who builds at the edge of **Web3 and AI**
 
 ## 🧰 Stack
 
-| | |
-|:--|:--|
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Motion](https://img.shields.io/badge/Motion-111?style=flat-square&logo=framer&logoColor=white) |
-| **Backend & data** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white) |
-| **Chains** | ![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white) ![Stellar](https://img.shields.io/badge/Stellar_·_Soroban-000?style=flat-square&logo=stellar&logoColor=white) ![Arbitrum](https://img.shields.io/badge/Arbitrum-2D374B?style=flat-square&logo=arbitrum&logoColor=white) ![Hedera](https://img.shields.io/badge/Hedera-222?style=flat-square&logo=hedera&logoColor=white) ![Casper](https://img.shields.io/badge/Casper-FF0011?style=flat-square) |
-| **AI** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-1A73E8?style=flat-square&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-111?style=flat-square&logo=openai&logoColor=white) |
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="assets/logos/typescript.svg" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/rust-dark.svg" /><img src="assets/logos/rust-light.svg" height="40" alt="Rust" title="Rust" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/solidity-dark.svg" /><img src="assets/logos/solidity-light.svg" height="40" alt="Solidity" title="Solidity" /></picture>&nbsp;&nbsp;<img src="assets/logos/python.svg" height="40" alt="Python" title="Python" />
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="assets/logos/next-js.svg" height="40" alt="Next.js" title="Next.js" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/react-dark.svg" /><img src="assets/logos/react-light.svg" height="40" alt="React" title="React" /></picture>&nbsp;&nbsp;<img src="assets/logos/tailwindcss.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/framer-dark.svg" /><img src="assets/logos/framer-light.svg" height="40" alt="Motion (Framer)" title="Motion (Framer)" /></picture>
+</td>
+</tr>
+<tr>
+<td><b>Backend &amp; data</b></td>
+<td>
+<img src="assets/logos/node-js.svg" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;<img src="assets/logos/supabase.svg" height="40" alt="Supabase" title="Supabase" />&nbsp;&nbsp;<img src="assets/logos/postgresql.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/vercel-dark.svg" /><img src="assets/logos/vercel-light.svg" height="40" alt="Vercel" title="Vercel" /></picture>
+</td>
+</tr>
+<tr>
+<td><b>Chains</b></td>
+<td>
+<img src="assets/logos/solana.svg" height="40" alt="Solana" title="Solana" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/stellar-dark.svg" /><img src="assets/logos/stellar-light.svg" height="40" alt="Stellar · Soroban" title="Stellar · Soroban" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/hedera-dark.svg" /><img src="assets/logos/hedera-light.svg" height="40" alt="Hedera" title="Hedera" /></picture>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Arbitrum-2D374B?style=flat-square" height="28" alt="Arbitrum" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Casper-FF0011?style=flat-square" height="28" alt="Casper" />
+</td>
+</tr>
+<tr>
+<td><b>AI</b></td>
+<td>
+<img src="assets/logos/claude-code.svg" height="40" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;<img src="assets/logos/gemini.svg" height="40" alt="Gemini" title="Gemini" />&nbsp;&nbsp;<img src="assets/logos/groq.svg" height="40" alt="Groq" title="Groq" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/openai-dark.svg" /><img src="assets/logos/openai-light.svg" height="40" alt="OpenAI Whisper" title="OpenAI Whisper" /></picture>
+</td>
+</tr>
+</table>
+
+<sub>Logos in SVG from <a href="https://svgl.app">svgl.app</a> and <a href="https://simpleicons.org">Simple Icons</a>, fetched with my <code>/logos-svg</code> skill.</sub>
+
+## 🧩 My Claude Code skills
+
+30 skills I use every day, in Spanish, installed with one command: cinematic scroll pages, web redesigns, videos with talking characters, security audits and more. **[alfa-skills →](https://github.com/ALFA117/alfa-skills)**
+
+<a href="https://github.com/ALFA117/alfa-skills"><img src="https://github.com/ALFA117/alfa-skills/raw/main/docs/img/skills.jpg" alt="My 30 Claude Code skills, each with its slash command and what it does: web design, video and images, code and GitHub, HeyGen avatars and ideas" width="100%" /></a>
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ALFA117/alfa-skills/main/instalar.sh | bash
+```
 
 ---
 
@@ -92,7 +129,7 @@ A noir amnesia platformer where an AI narrator writes your memory fragments; fin
 | [pepe-companero](https://github.com/ALFA117/pepe-companero) | Students correct an AI classmate; teachers get a real diagnosis | 🟢 |
 | [SereneAI](https://github.com/ALFA117/SereneAI) | Voice mental-health companion with crisis detection and hotline referral | ⚪ |
 | [AliMentor_AI](https://github.com/ALFA117/AliMentor_AI) | Checks a menu against allergies and dietary restrictions | ⚪ |
-| [alfa-skills](https://github.com/ALFA117/alfa-skills) | My Claude Code skills: web design, animation, video and more | 🟢 |
+| [alfa-skills](https://github.com/ALFA117/alfa-skills) | 30 Claude Code skills: scroll-driven pages, web design, video, security and more | 🟢 |
 
 **Stellar**
 
