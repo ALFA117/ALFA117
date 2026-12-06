@@ -67,7 +67,7 @@ curl -fsSL https://raw.githubusercontent.com/ALFA117/alfa-skills/main/instalar.s
 ## 📈 Activity
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ALFA117&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark&title_color=a78bfa&icon_color=22d3ee" /><img src="https://github-readme-stats.vercel.app/api?username=ALFA117&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=7c3aed&icon_color=0891b2" alt="ALFA's GitHub stats" height="170" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ALFA117&theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ALFA117&theme=github" alt="ALFA's GitHub stats" height="170" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ALFA117&hide_border=true&theme=github-dark-blue&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa" /><img src="https://streak-stats.demolab.com?user=ALFA117&hide_border=true&ring=7c3aed&fire=0891b2&currStreakLabel=7c3aed" alt="ALFA's contribution streak" height="170" /></picture>
 </p>
 
