@@ -20,7 +20,9 @@ I'm a full-stack developer from Mexico who builds at the edge of **Web3 and AI**
 - 🇲🇽 **Built for Latin America.** Spanish first, WhatsApp-friendly, light on data, and priced for real budgets.
 - 🚀 **Ship, then polish.** Every README says what works today and what doesn't.
 
-**Latest:** 🦎 [Pepe, el compañero que se equivoca](https://github.com/ALFA117/pepe-companero): an axolotl classmate who gets his homework wrong on purpose so kids learn by correcting him. Built for the UniconHub Hack 2026. [Try it](https://pepe-companero.vercel.app) · [Watch the videos](https://pepe-companero.vercel.app/demo)
+**Latest:** 🐒 [Mongli.mou](https://github.com/ALFA117/mongli-mou): open API for peso on-ramps, payouts and passkey wallets on Stellar testnet, with signed webhooks, a TypeScript SDK and simulated SPEI. [Try it](https://mongli-mou.vercel.app)
+
+**Also new:** 🦎 [Pepe, el compañero que se equivoca](https://github.com/ALFA117/pepe-companero): an axolotl classmate who gets his homework wrong on purpose so kids learn by correcting him. Built for the UniconHub Hack 2026. [Try it](https://pepe-companero.vercel.app) · [Watch the videos](https://pepe-companero.vercel.app/demo)
 
 ## 🧰 Stack
 
@@ -139,6 +141,7 @@ A noir amnesia platformer where an AI narrator writes your memory fragments; fin
 
 | Project | What it does | |
 |:--|:--|:--:|
+| [mongli-mou](https://github.com/ALFA117/mongli-mou) | Open API for MXN on-ramps, payouts and passkey wallets (testnet beta) | 🟡 |
 | [MongliPool](https://github.com/ALFA117/MongliPool) · [deck](https://github.com/ALFA117/presentacionde-Monglipool) | ZK privacy pool with on-chain Groth16 verification | 🟢 |
 | [fyv-box](https://github.com/ALFA117/fyv-box) | Safe Stellar onboarding: scam drills plus an on-chain credential | 🟡 |
 | [sepuente](https://github.com/ALFA117/sepuente) | Open-source SEP-24 anchor adapter for Mexican peso on-ramps | 🟡 |
@@ -176,7 +179,7 @@ A noir amnesia platformer where an AI narrator writes your memory fragments; fin
 | [kipu-anon](https://github.com/ALFA117/kipu-anon) | Deterministic pseudonymization of a payments corpus | 🟢 |
 | [Crystal-Vanilla](https://github.com/ALFA117/Crystal-Vanilla) | Production calculator for manufacturing runs | 🟡 |
 | [Flor-de-SIL](https://github.com/ALFA117/Flor-de-SIL) | Flower-arrangement catalog with admin panel | 🟡 |
-| [ALFA_EDG](https://github.com/ALFA117/ALFA_EDG) | This portfolio: 42 projects with links and real status, ES/EN | 🟢 |
+| [ALFA_EDG](https://github.com/ALFA117/ALFA_EDG) | This portfolio: 44 projects with links and real status, ES/EN | 🟢 |
 
 **Workshops & templates**
 
